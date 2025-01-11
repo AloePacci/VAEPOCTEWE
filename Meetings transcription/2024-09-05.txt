@@ -1,0 +1,4 @@
+- Se recomienda usar optuna, para que los valores converjan.
+- Empezar a tener gráficas de overfit y de comparación de redes.
+- No tiene mal comportamiento pero no estima bien a futuro, penalizar más el que se equivoque a futuro. Y aumentar el interstep (cuanto a futuro tiene que mirar)
+- Alejandro Quiere comparar con una red que mantiene el estado que conoce en lugar de intentar inferir

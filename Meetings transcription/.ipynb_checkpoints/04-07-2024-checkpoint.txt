@@ -1,0 +1,11 @@
+- Tengo que rehacer lo que hizo samuel en  https://github.com/derpberk/ModelGuidedPatrolling
+
+
+- Aplicar una LSTM.
+
+- Aplicar los costes MSE, KL y UNET
+
+dados t0-5  tengo que sacar t6-10
+
+
+aplicar al loss una reducción de coste por el tiempo  0.99**i

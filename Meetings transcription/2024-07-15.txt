@@ -1,0 +1,9 @@
+
+- En la parte del LSTM (encoder), no debo usar el forgetting factor.
+
+- Tratar de incluir capas de atención
+
+- Visual transformers entrenados desde 0 (si disponemos de carga computacional)
+
+
+Objetivo: Entrenar

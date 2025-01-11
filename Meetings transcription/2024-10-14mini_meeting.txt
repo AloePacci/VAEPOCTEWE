@@ -1,0 +1,4 @@
+hacer subpixels, cada subpixel un regresor (ultimo valor medido) ()XGbus
+
+hacer un arbol con esa majorgrid
+

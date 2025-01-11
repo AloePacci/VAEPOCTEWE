@@ -1,0 +1,16 @@
+Escribir:
+- En la introducción, objetivo general y lo que tragamos despues
+- Los algoritmos actuales no tratan futuro, queremos planificar futuro, Y necesitamos un modelo de contaminantes
+
+- futuras lineas enn conclusion (closing the loop)
+
+
+
+Comparar con arboles, Otros modelos de autoregresión (gausiano con kernel temporal), algoritmo base (lo que veo es lo que tengo)
+
+Hay que hacer un cambio completo a la visualización de las gráficas
+Los resultados deben mostrar, lo que queremos, el entrenamiento, error de test, error de train.
+Mostrar la salida predicha contra la real
+
+
+ver becas pif anteriores.

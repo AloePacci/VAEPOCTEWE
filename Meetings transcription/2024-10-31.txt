@@ -1,0 +1,11 @@
+añadir barra de color y blanco y negro W
+investigar formula Greedy (explicar que para cada vehículo la posición para alejarse o acercarse, se calcula y luego el sibuiente toma la ya tomada, hay un orden para los vehículos)
+Secciones de general a específico. (escribe encima de cada párrafo la idea que quieres expresar)
+Centrarme en una sección (
+- Introducción: Motivar (empezar con Problema (dinámica))
+- 
+)
+Resultados: Posibilidad datos cruzados
+Tener el artículo lo antes posible. Propongo acabar Metodología y enviarlo lo antes posible.
+
+Escribe → Corrige para que esté bien → Que esté bien y bonito

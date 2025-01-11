@@ -1,0 +1,22 @@
+%No es un gridmap, es un grafo.
+%Explicar algo más las cosas
+%añadir problema a resolver al principio
+%Definir V antes. no volver a hablar de cosas, antes de grafo
+%Meter simulador dentro del environment. (Primero la descripción del entorno)
+%Extender para explicar las reglas que rigen todo.
+%Hablar de informative path planning and characterization. Lo que planteamos hacer para resolver el problema.
+%Hablar que existen dos problemas ligados. La estimación a futuro con unas entradas buenas a predicción buena. Y el "Information Gathering". En este trabajo nos centramos en lo primero. Para la segunda usamos una política greedy (hablar primero) pero no nos centramos ni es óptima.
+%Hablar de política greedy como criiterios.
+
+%Hacer ejemplos de cada uno de los pesos del greedy como se comportan si son muy grandes
+
+%cambiar todo lo que sea escrito a símbolos, no pensar que es código.
+%Explicar VAE, sin tener que irse a otro paper. Sobretodo el prior y el posterior
+
+%En los losses cambiar los pesos a \omega1 \omega2 \omega3
+%Quitar inner working. No hay que ser culto, mejor ser conciso
+% the inner working --> The simulator is described in...
+%Meter alguna referencia que  diga que tu simulador es realista
+%Buscar simplificar, quitar bordes a las figuras de mapa
+%Quitar bordes negros de las figuras a no ser que se quiera dar profundidad
+%Asignar una paleta de colores a cada artículo, para representarlo todo

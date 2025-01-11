@@ -1,0 +1,14 @@
+estudiar el overfit del VAE.
+Si está seguro, debe dar el mismo valor 10 veces, sino, debe dar 10 valores distintos
+Buscar la forma que las sigmas no sean pequeñas cuando no está seguro
+
+
+
+Para un futuro, meter el rango de la varianza (propone Ale Casado)
+
+Samuel quiere meter un predictor del error. Una red que estime el MSE y lo realimente
+Se añade loss de MSE predicho frente a MSE real.
+
+
+
+Hoy, arreglar abstract, elegir un título provesional y arreglar imagen Loss.

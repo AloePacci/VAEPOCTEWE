@@ -1,0 +1,5 @@
+se fijan los intervalos cada 5 timesteps. de t-20 a t0 de entrada. De t0 a t20 de salida.
+
+Para aplicar pesos a las salidas se aplica un gamma**step
+
+se va a utilizar un nuevo benchmark más sencillo de dispersión esférica

@@ -1,0 +1,4 @@
+- Cambiar la metodología y reentrenar con greedy teniendo en cuenta solo la edad de las medidas, siguiendo lo que hizo Samuel en el paper anterior del VAE.
+- Mostrar resultados lo antes posible para decidir si se cambia el planner (intentaré que estén para esta noche).
+
+- Alejandro Mendoza colaborará con el capítulo de libro si es necesario

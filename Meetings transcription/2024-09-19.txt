@@ -1,0 +1,15 @@
+las RN minimizan los losses mas grandes
+benchmark persecución
+Contaminación tiene un foco y se expande de forma expansiva(radial)
+Seguir pensando en añadir secuencialidad /recursividad
+
+Añadir pesos a distintos instantes futuros, dandole peso mayior a prediccionesç
+
+añadir filtro gausiano / kernel a partículas (no centrarnos en zonas de lata / baja contaminación, sino zonas donde la información es valiosa).
+
+si no puedo crear partícula, la partícula empuja a otras
+
+Idea futura (drones cooperan para arrestar vehículo en fuga adivinando la ruta futura)
+
+Idea propia(mezclar en el dataset vehículos con distintos comportamientos (greedy vs comportamiento aleatorio))
+
